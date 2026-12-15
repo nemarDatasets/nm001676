@@ -1,0 +1,117 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Castelhano, João": {
+      "orcid": "0000-0002-8996-1515",
+      "affiliations": [
+        {
+          "name": "University of Coimbra",
+          "identifier": "https://ror.org/04z8k9a98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Tavares, Paula": {},
+    "Mouga, Susana": {
+      "orcid": "0000-0003-1072-4208",
+      "affiliations": [
+        {
+          "name": "University of Coimbra",
+          "identifier": "https://ror.org/04z8k9a98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Oliveira, Guiomar": {
+      "orcid": "0000-0002-7049-1277",
+      "affiliations": [
+        {
+          "name": "University of Coimbra",
+          "identifier": "https://ror.org/04z8k9a98",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Centro Hospitalar de Coimbra"
+        }
+      ]
+    },
+    "Castelo-Branco, Miguel": {
+      "orcid": "0000-0003-4364-6373",
+      "affiliations": [
+        {
+          "name": "University of Coimbra",
+          "identifier": "https://ror.org/04z8k9a98",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21643179",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.clinph.2018.01.072",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1097/WNR.0000000000000576",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001676",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001676",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG latinus Model: An EEG Dataset of Face Perception in Autism Spectrum Disorder",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "8.04 GB (45 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG recordings from 44 participants performing a face-perception task in which photographic, schematic and Mooney stimuli were judged as face or non-face. The release includes 10 participants with autism spectrum disorder and 34 controls, recorded with 36 scalp EEG channels and four ocular channels at 1000 Hz. It is a BIDS conversion of the complete deposited Zenodo release, with event tables retained and group and clinical information omitted.",
+  "methods_description": "EEG was recorded at 1000 Hz from 36 scalp channels plus four ocular channels (HEOL, HEOR, VEOU, VEOL) while participants judged whether photographic, schematic and Mooney stimuli looked like faces. Source EEGLAB SET/FDT files were converted to BrainVision format with float32 values and n/a units. No filtering, resampling, rereferencing or artifact correction was applied during conversion.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "autism spectrum disorder"
+    },
+    {
+      "term": "face perception"
+    },
+    {
+      "term": "Mooney faces"
+    },
+    {
+      "term": "perceptual decision making"
+    }
+  ],
+  "source_hash": "6809d7443bb645eaac44764cb9ac62a23eea32cab4978dba710f628b8583b5b8"
+}
