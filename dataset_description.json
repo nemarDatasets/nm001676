@@ -30,5 +30,6 @@
       "Name": "pybv / MNE-Python",
       "Description": "EEGLAB signal conversion to BrainVision; source numeric samples retained with n/a physical units. Source participant labels replaced, without releasing a crosswalk. Identifying native metadata omitted."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001676"
 }
