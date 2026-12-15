@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-15T02:53:49+00:00",
-  "dataset_id": "zenodo_21643179_bids",
+  "dataset_id": "nm001676",
   "dataset_title": "EEG latinus Model: An EEG Dataset of Face Perception in Autism Spectrum Disorder",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
