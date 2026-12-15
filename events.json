@@ -1,0 +1,25 @@
+{
+  "value": {
+    "Description": "Unchanged upstream event code",
+    "Levels": {
+      "1": "RspFace",
+      "10": "lines",
+      "11": "Mooney Faces Upright",
+      "12": "Mooney Faces Inverted",
+      "2": "Rsp NoFace",
+      "3": "Mooney Faces Scrambled",
+      "4": "Photographic Faces Upright",
+      "5": "Photographic Faces Inverted",
+      "6": "Photographic Faces Scrambled",
+      "7": "Schematic Faces Upright",
+      "8": "Schematic Faces Inverted",
+      "9": "eggs"
+    }
+  },
+  "trial_type": {
+    "Description": "Label copied from the source event dictionary; undocumented values retain an explicit unknown-meaning label"
+  },
+  "sample": {
+    "Description": "Sample coordinate copied from source events.tsv"
+  }
+}

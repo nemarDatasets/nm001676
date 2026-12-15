@@ -1,0 +1,26 @@
+{
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "FilterDescription": {
+      "Description": "n/a"
+    }
+  },
+  "HardwareFilters": {
+    "FilterDescription": {
+      "Description": "Low pass 300Hz"
+    }
+  },
+  "SoftwareVersions": "Scan 4.3",
+  "ManufacturersModelName": "NuAmps 40",
+  "Manufacturer": "Neuroscan",
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "CZ",
+  "CapManufacturersModelName": "QuickCap Neuroscan",
+  "InstitutionName": "University of Coimbra",
+  "TaskName": "FacePerception",
+  "EEGChannelCount": 36,
+  "EOGChannelCount": 4,
+  "RecordingType": "continuous",
+  "RecordingDuration": 1213.32,
+  "SamplingFrequency": 1000.0
+}

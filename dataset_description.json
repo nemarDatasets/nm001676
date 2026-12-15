@@ -1,0 +1,34 @@
+{
+  "Name": "EEG latinus Model: An EEG Dataset of Face Perception in Autism Spectrum Disorder",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Castelhano, João",
+    "Tavares, Paula",
+    "Mouga, Susana",
+    "Oliveira, Guiomar",
+    "Castelo-Branco, Miguel"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.21643179",
+      "URL": "https://zenodo.org/records/21643179",
+      "Version": "rawdata 1.0"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.clinph.2018.01.072",
+    "https://doi.org/10.1097/WNR.0000000000000576"
+  ],
+  "EthicsApprovals": [
+    "The Ethics Committee of the University of Coimbra approved all\nprocedures which were in accordance with the declaration of Hel-\nsinki."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "pybv / MNE-Python",
+      "Description": "EEGLAB signal conversion to BrainVision; source numeric samples retained with n/a physical units. Source participant labels replaced, without releasing a crosswalk. Identifying native metadata omitted."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Converted all 44 deposited EEG recordings and event tables from https://doi.org/10.5281/zenodo.21643179; removed source identifying metadata, documents and participant tables.

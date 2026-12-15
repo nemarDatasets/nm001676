@@ -1,0 +1,905 @@
+onset	duration	sample	value	trial_type
+7.917	n/a	7917	1	RspFace
+8.27	n/a	8270	3	Mooney Faces Scrambled
+15.963	n/a	15963	2	Rsp NoFace
+16.364	n/a	16364	10	lines
+18.186	n/a	18186	2	Rsp NoFace
+18.894	n/a	18894	7	Schematic Faces Upright
+19.386	n/a	19386	1	RspFace
+21.388	n/a	21388	5	Photographic Faces Inverted
+21.914	n/a	21914	1	RspFace
+24.023	n/a	24023	12	Mooney Faces Inverted
+24.729	n/a	24729	1	RspFace
+26.764	n/a	26764	9	eggs
+27.865	n/a	27865	2	Rsp NoFace
+29.27	n/a	29270	11	Mooney Faces Upright
+29.832	n/a	29832	1	RspFace
+31.788	n/a	31788	5	Photographic Faces Inverted
+32.216	n/a	32216	1	RspFace
+34.516	n/a	34516	3	Mooney Faces Scrambled
+35.481	n/a	35481	2	Rsp NoFace
+37.033	n/a	37033	9	eggs
+37.769	n/a	37769	2	Rsp NoFace
+39.857	n/a	39857	5	Photographic Faces Inverted
+40.269	n/a	40269	1	RspFace
+42.387	n/a	42387	6	Photographic Faces Scrambled
+43.165	n/a	43165	1	RspFace
+45.21	n/a	45210	11	Mooney Faces Upright
+45.884	n/a	45884	1	RspFace
+48.069	n/a	48069	8	Schematic Faces Inverted
+48.764	n/a	48764	1	RspFace
+50.798	n/a	50798	4	Photographic Faces Upright
+51.388	n/a	51388	1	RspFace
+53.41	n/a	53410	6	Photographic Faces Scrambled
+54.922	n/a	54922	2	Rsp NoFace
+55.951	n/a	55951	7	Schematic Faces Upright
+56.57	n/a	56570	1	RspFace
+58.669	n/a	58669	7	Schematic Faces Upright
+59.465	n/a	59465	1	RspFace
+61.092	n/a	61092	12	Mooney Faces Inverted
+62.073	n/a	62073	2	Rsp NoFace
+63.81	n/a	63810	3	Mooney Faces Scrambled
+64.856	n/a	64856	2	Rsp NoFace
+66.434	n/a	66434	6	Photographic Faces Scrambled
+67.64	n/a	67640	2	Rsp NoFace
+68.951	n/a	68951	8	Schematic Faces Inverted
+69.559	n/a	69559	1	RspFace
+71.457	n/a	71457	10	lines
+72.119	n/a	72119	2	Rsp NoFace
+74.198	n/a	74198	4	Photographic Faces Upright
+75.126	n/a	75126	1	RspFace
+76.951	n/a	76951	9	eggs
+77.83	n/a	77830	2	Rsp NoFace
+79.575	n/a	79575	3	Mooney Faces Scrambled
+82.037	n/a	82037	2	Rsp NoFace
+82.41	n/a	82410	4	Photographic Faces Upright
+84.165	n/a	84165	1	RspFace
+85.044	n/a	85044	6	Photographic Faces Scrambled
+86.228	n/a	86228	2	Rsp NoFace
+87.762	n/a	87762	3	Mooney Faces Scrambled
+88.627	n/a	88627	2	Rsp NoFace
+90.291	n/a	90291	6	Photographic Faces Scrambled
+91.875	n/a	91875	2	Rsp NoFace
+93.021	n/a	93021	12	Mooney Faces Inverted
+94.673	n/a	94673	2	Rsp NoFace
+95.633	n/a	95633	11	Mooney Faces Upright
+96.257	n/a	96257	1	RspFace
+98.044	n/a	98044	6	Photographic Faces Scrambled
+99.632	n/a	99632	2	Rsp NoFace
+100.785	n/a	100785	7	Schematic Faces Upright
+101.504	n/a	101504	1	RspFace
+103.515	n/a	103515	4	Photographic Faces Upright
+104.016	n/a	104016	1	RspFace
+106.244	n/a	106244	10	lines
+106.879	n/a	106879	2	Rsp NoFace
+108.762	n/a	108762	7	Schematic Faces Upright
+109.231	n/a	109231	1	RspFace
+111.291	n/a	111291	11	Mooney Faces Upright
+111.951	n/a	111951	1	RspFace
+113.809	n/a	113809	3	Mooney Faces Scrambled
+114.302	n/a	114302	1	RspFace
+116.421	n/a	116421	5	Photographic Faces Inverted
+116.925	n/a	116925	1	RspFace
+118.938	n/a	118938	6	Photographic Faces Scrambled
+120.429	n/a	120429	2	Rsp NoFace
+121.456	n/a	121456	11	Mooney Faces Upright
+121.98	n/a	121980	1	RspFace
+123.973	n/a	123973	7	Schematic Faces Upright
+124.411	n/a	124411	1	RspFace
+126.37	n/a	126370	10	lines
+127.053	n/a	127053	2	Rsp NoFace
+128.982	n/a	128982	5	Photographic Faces Inverted
+129.452	n/a	129452	1	RspFace
+131.406	n/a	131406	11	Mooney Faces Upright
+131.932	n/a	131932	1	RspFace
+133.9	n/a	133900	6	Photographic Faces Scrambled
+134.491	n/a	134491	2	Rsp NoFace
+136.547	n/a	136547	3	Mooney Faces Scrambled
+137.481	n/a	137481	2	Rsp NoFace
+139.275	n/a	139275	12	Mooney Faces Inverted
+139.976	n/a	139976	1	RspFace
+142.005	n/a	142005	11	Mooney Faces Upright
+142.44	n/a	142440	1	RspFace
+144.746	n/a	144746	10	lines
+145.255	n/a	145255	2	Rsp NoFace
+147.369	n/a	147369	12	Mooney Faces Inverted
+148.039	n/a	148039	1	RspFace
+149.993	n/a	149993	6	Photographic Faces Scrambled
+150.599	n/a	150599	2	Rsp NoFace
+152.711	n/a	152711	4	Photographic Faces Upright
+153.334	n/a	153334	1	RspFace
+155.122	n/a	155122	8	Schematic Faces Inverted
+155.574	n/a	155574	1	RspFace
+157.864	n/a	157864	9	eggs
+158.373	n/a	158373	2	Rsp NoFace
+160.487	n/a	160487	4	Photographic Faces Upright
+160.869	n/a	160869	1	RspFace
+163.322	n/a	163322	10	lines
+163.78	n/a	163780	2	Rsp NoFace
+166.063	n/a	166063	5	Photographic Faces Inverted
+166.515	n/a	166515	1	RspFace
+168.368	n/a	168368	12	Mooney Faces Inverted
+168.93	n/a	168930	1	RspFace
+170.992	n/a	170992	9	eggs
+171.506	n/a	171506	2	Rsp NoFace
+173.733	n/a	173733	10	lines
+174.273	n/a	174273	2	Rsp NoFace
+176.227	n/a	176227	4	Photographic Faces Upright
+176.673	n/a	176673	1	RspFace
+178.874	n/a	178874	10	lines
+179.344	n/a	179344	2	Rsp NoFace
+181.604	n/a	181604	4	Photographic Faces Upright
+182.047	n/a	182047	1	RspFace
+184.216	n/a	184216	12	Mooney Faces Inverted
+184.911	n/a	184911	1	RspFace
+186.733	n/a	186733	5	Photographic Faces Inverted
+187.406	n/a	187406	1	RspFace
+189.368	n/a	189368	3	Mooney Faces Scrambled
+190.19	n/a	190190	2	Rsp NoFace
+192.098	n/a	192098	7	Schematic Faces Upright
+192.621	n/a	192621	1	RspFace
+194.839	n/a	194839	8	Schematic Faces Inverted
+195.229	n/a	195229	1	RspFace
+197.227	n/a	197227	9	eggs
+197.804	n/a	197804	2	Rsp NoFace
+199.874	n/a	199874	8	Schematic Faces Inverted
+200.444	n/a	200444	1	RspFace
+202.498	n/a	202498	5	Photographic Faces Inverted
+202.86	n/a	202860	1	RspFace
+205.214	n/a	205214	8	Schematic Faces Inverted
+205.546	n/a	205546	1	RspFace
+207.967	n/a	207967	9	eggs
+208.474	n/a	208474	2	Rsp NoFace
+210.344	n/a	210344	5	Photographic Faces Inverted
+210.861	n/a	210861	1	RspFace
+212.767	n/a	212767	8	Schematic Faces Inverted
+213.229	n/a	213229	1	RspFace
+215.591	n/a	215591	7	Schematic Faces Upright
+216.283	n/a	216283	1	RspFace
+218.119	n/a	218119	9	eggs
+218.601	n/a	218601	2	Rsp NoFace
+220.518	n/a	220518	11	Mooney Faces Upright
+221.016	n/a	221016	1	RspFace
+223.142	n/a	223142	9	eggs
+223.624	n/a	223624	2	Rsp NoFace
+225.542	n/a	225542	7	Schematic Faces Upright
+225.944	n/a	225944	1	RspFace
+228.294	n/a	228294	12	Mooney Faces Inverted
+228.998	n/a	228998	2	Rsp NoFace
+231.129	n/a	231129	3	Mooney Faces Scrambled
+231.622	n/a	231622	2	Rsp NoFace
+233.752	n/a	233752	8	Schematic Faces Inverted
+234.405	n/a	234405	1	RspFace
+236.258	n/a	236258	12	Mooney Faces Inverted
+236.981	n/a	236981	1	RspFace
+238.999	n/a	238999	10	lines
+239.476	n/a	239476	2	Rsp NoFace
+241.517	n/a	241517	4	Photographic Faces Upright
+241.955	n/a	241955	1	RspFace
+244.245	n/a	244245	11	Mooney Faces Upright
+244.722	n/a	244722	1	RspFace
+247.092	n/a	247092	8	Schematic Faces Inverted
+247.458	n/a	247458	1	RspFace
+254.874	n/a	254874	1	RspFace
+255.256	n/a	255256	5	Photographic Faces Inverted
+255.85	n/a	255850	1	RspFace
+257.868	n/a	257868	12	Mooney Faces Inverted
+258.442	n/a	258442	1	RspFace
+260.291	n/a	260291	10	lines
+260.825	n/a	260825	2	Rsp NoFace
+263.009	n/a	263009	8	Schematic Faces Inverted
+263.353	n/a	263353	1	RspFace
+265.632	n/a	265632	12	Mooney Faces Inverted
+266.056	n/a	266056	1	RspFace
+268.149	n/a	268149	6	Photographic Faces Scrambled
+268.679	n/a	268679	2	Rsp NoFace
+270.796	n/a	270796	6	Photographic Faces Scrambled
+271.622	n/a	271622	2	Rsp NoFace
+273.514	n/a	273514	4	Photographic Faces Upright
+273.958	n/a	273958	1	RspFace
+276.148	n/a	276148	3	Mooney Faces Scrambled
+276.82	n/a	276820	2	Rsp NoFace
+278.995	n/a	278995	7	Schematic Faces Upright
+279.428	n/a	279428	1	RspFace
+281.725	n/a	281725	12	Mooney Faces Inverted
+282.194	n/a	282194	1	RspFace
+284.465	n/a	284465	6	Photographic Faces Scrambled
+285.041	n/a	285041	2	Rsp NoFace
+286.982	n/a	286982	8	Schematic Faces Inverted
+287.425	n/a	287425	1	RspFace
+289.477	n/a	289477	6	Photographic Faces Scrambled
+290.656	n/a	290656	1	RspFace
+292.229	n/a	292229	7	Schematic Faces Upright
+292.8	n/a	292800	1	RspFace
+294.841	n/a	294841	8	Schematic Faces Inverted
+295.231	n/a	295231	1	RspFace
+297.359	n/a	297359	11	Mooney Faces Upright
+297.807	n/a	297807	1	RspFace
+299.759	n/a	299759	9	eggs
+300.446	n/a	300446	2	Rsp NoFace
+302.382	n/a	302382	10	lines
+302.942	n/a	302942	2	Rsp NoFace
+305.123	n/a	305123	8	Schematic Faces Inverted
+305.469	n/a	305469	2	Rsp NoFace
+307.959	n/a	307959	12	Mooney Faces Inverted
+308.797	n/a	308797	1	RspFace
+310.594	n/a	310594	10	lines
+311.676	n/a	311676	2	Rsp NoFace
+313.43	n/a	313430	8	Schematic Faces Inverted
+314.044	n/a	314044	1	RspFace
+315.853	n/a	315853	7	Schematic Faces Upright
+316.38	n/a	316380	1	RspFace
+318.371	n/a	318371	12	Mooney Faces Inverted
+318.875	n/a	318875	1	RspFace
+320.876	n/a	320876	3	Mooney Faces Scrambled
+321.595	n/a	321595	2	Rsp NoFace
+323.288	n/a	323288	4	Photographic Faces Upright
+323.802	n/a	323802	1	RspFace
+325.794	n/a	325794	11	Mooney Faces Upright
+327.001	n/a	327001	1	RspFace
+328.43	n/a	328430	4	Photographic Faces Upright
+328.984	n/a	328984	1	RspFace
+331.041	n/a	331041	3	Mooney Faces Scrambled
+331.672	n/a	331672	2	Rsp NoFace
+333.465	n/a	333465	11	Mooney Faces Upright
+333.944	n/a	333944	1	RspFace
+336.088	n/a	336088	9	eggs
+336.583	n/a	336583	2	Rsp NoFace
+338.712	n/a	338712	9	eggs
+339.207	n/a	339207	2	Rsp NoFace
+341.219	n/a	341219	11	Mooney Faces Upright
+341.755	n/a	341755	1	RspFace
+343.83	n/a	343830	7	Schematic Faces Upright
+344.379	n/a	344379	1	RspFace
+346.348	n/a	346348	4	Photographic Faces Upright
+346.81	n/a	346810	1	RspFace
+348.983	n/a	348983	9	eggs
+349.498	n/a	349498	2	Rsp NoFace
+351.595	n/a	351595	4	Photographic Faces Upright
+352.089	n/a	352089	1	RspFace
+354.113	n/a	354113	6	Photographic Faces Scrambled
+354.649	n/a	354649	1	RspFace
+356.96	n/a	356960	9	eggs
+357.577	n/a	357577	2	Rsp NoFace
+359.701	n/a	359701	7	Schematic Faces Upright
+360.12	n/a	360120	1	RspFace
+362.207	n/a	362207	5	Photographic Faces Inverted
+362.808	n/a	362808	1	RspFace
+364.96	n/a	364960	9	eggs
+365.447	n/a	365447	2	Rsp NoFace
+367.677	n/a	367677	3	Mooney Faces Scrambled
+368.326	n/a	368326	2	Rsp NoFace
+370.419	n/a	370419	5	Photographic Faces Inverted
+370.917	n/a	370917	1	RspFace
+373.254	n/a	373254	6	Photographic Faces Scrambled
+373.957	n/a	373957	1	RspFace
+376.101	n/a	376101	7	Schematic Faces Upright
+376.724	n/a	376724	1	RspFace
+378.63	n/a	378630	5	Photographic Faces Inverted
+379.012	n/a	379012	1	RspFace
+381.36	n/a	381360	5	Photographic Faces Inverted
+381.971	n/a	381971	1	RspFace
+383.866	n/a	383866	10	lines
+384.418	n/a	384418	2	Rsp NoFace
+386.594	n/a	386594	11	Mooney Faces Upright
+387.137	n/a	387137	1	RspFace
+389.112	n/a	389112	11	Mooney Faces Upright
+389.617	n/a	389617	1	RspFace
+391.428	n/a	391428	6	Photographic Faces Scrambled
+391.984	n/a	391984	1	RspFace
+394.146	n/a	394146	9	eggs
+394.751	n/a	394751	2	Rsp NoFace
+396.781	n/a	396781	10	lines
+397.519	n/a	397519	2	Rsp NoFace
+399.498	n/a	399498	8	Schematic Faces Inverted
+400.013	n/a	400013	1	RspFace
+401.921	n/a	401921	4	Photographic Faces Upright
+402.461	n/a	402461	1	RspFace
+404.532	n/a	404532	3	Mooney Faces Scrambled
+405.243	n/a	405243	2	Rsp NoFace
+406.932	n/a	406932	8	Schematic Faces Inverted
+407.482	n/a	407482	1	RspFace
+409.356	n/a	409356	12	Mooney Faces Inverted
+410.138	n/a	410138	1	RspFace
+412.097	n/a	412097	3	Mooney Faces Scrambled
+412.664	n/a	412664	2	Rsp NoFace
+414.484	n/a	414484	5	Photographic Faces Inverted
+414.968	n/a	414968	1	RspFace
+417.108	n/a	417108	9	eggs
+417.607	n/a	417607	2	Rsp NoFace
+419.755	n/a	419755	3	Mooney Faces Scrambled
+420.455	n/a	420455	2	Rsp NoFace
+422.248	n/a	422248	4	Photographic Faces Upright
+422.693	n/a	422693	1	RspFace
+424.989	n/a	424989	7	Schematic Faces Upright
+425.413	n/a	425413	1	RspFace
+427.624	n/a	427624	9	eggs
+428.148	n/a	428148	2	Rsp NoFace
+430.237	n/a	430237	12	Mooney Faces Inverted
+430.729	n/a	430729	1	RspFace
+432.966	n/a	432966	5	Photographic Faces Inverted
+433.496	n/a	433496	1	RspFace
+435.484	n/a	435484	7	Schematic Faces Upright
+435.912	n/a	435912	1	RspFace
+438.096	n/a	438096	10	lines
+438.616	n/a	438616	2	Rsp NoFace
+440.613	n/a	440613	4	Photographic Faces Upright
+441.047	n/a	441047	1	RspFace
+443.237	n/a	443237	4	Photographic Faces Upright
+443.719	n/a	443719	1	RspFace
+445.86	n/a	445860	10	lines
+446.357	n/a	446357	2	Rsp NoFace
+448.39	n/a	448390	12	Mooney Faces Inverted
+449.062	n/a	449062	1	RspFace
+450.895	n/a	450895	3	Mooney Faces Scrambled
+451.508	n/a	451508	2	Rsp NoFace
+453.518	n/a	453518	6	Photographic Faces Scrambled
+454.227	n/a	454227	1	RspFace
+455.942	n/a	455942	12	Mooney Faces Inverted
+457.058	n/a	457058	2	Rsp NoFace
+458.342	n/a	458342	11	Mooney Faces Upright
+459.266	n/a	459266	1	RspFace
+460.977	n/a	460977	11	Mooney Faces Upright
+461.554	n/a	461554	1	RspFace
+463.365	n/a	463365	10	lines
+463.888	n/a	463888	2	Rsp NoFace
+465.894	n/a	465894	8	Schematic Faces Inverted
+466.624	n/a	466624	1	RspFace
+468.282	n/a	468282	5	Photographic Faces Inverted
+468.783	n/a	468783	1	RspFace
+470.705	n/a	470705	11	Mooney Faces Upright
+471.183	n/a	471183	1	RspFace
+473.447	n/a	473447	10	lines
+473.983	n/a	473983	2	Rsp NoFace
+475.953	n/a	475953	8	Schematic Faces Inverted
+476.414	n/a	476414	1	RspFace
+478.564	n/a	478564	5	Photographic Faces Inverted
+478.974	n/a	478974	1	RspFace
+480.976	n/a	480976	6	Photographic Faces Scrambled
+481.645	n/a	481645	1	RspFace
+483.505	n/a	483505	7	Schematic Faces Upright
+484.509	n/a	484509	1	RspFace
+485.905	n/a	485905	3	Mooney Faces Scrambled
+486.7	n/a	486700	2	Rsp NoFace
+492.689	n/a	492689	1	RspFace
+492.965	n/a	492965	11	Mooney Faces Upright
+493.585	n/a	493585	1	RspFace
+495.694	n/a	495694	9	eggs
+496.224	n/a	496224	2	Rsp NoFace
+498.212	n/a	498212	4	Photographic Faces Upright
+498.592	n/a	498592	1	RspFace
+500.836	n/a	500836	6	Photographic Faces Scrambled
+501.375	n/a	501375	1	RspFace
+503.353	n/a	503353	12	Mooney Faces Inverted
+503.903	n/a	503903	1	RspFace
+505.765	n/a	505765	7	Schematic Faces Upright
+506.255	n/a	506255	1	RspFace
+508.271	n/a	508271	11	Mooney Faces Upright
+508.701	n/a	508701	1	RspFace
+511.012	n/a	511012	3	Mooney Faces Scrambled
+511.596	n/a	511596	1	RspFace
+513.858	n/a	513858	8	Schematic Faces Inverted
+514.267	n/a	514267	1	RspFace
+516.692	n/a	516692	12	Mooney Faces Inverted
+517.21	n/a	517210	1	RspFace
+519.103	n/a	519103	3	Mooney Faces Scrambled
+519.864	n/a	519864	2	Rsp NoFace
+521.856	n/a	521856	6	Photographic Faces Scrambled
+522.712	n/a	522712	1	RspFace
+524.349	n/a	524349	7	Schematic Faces Upright
+524.791	n/a	524791	1	RspFace
+526.761	n/a	526761	12	Mooney Faces Inverted
+527.366	n/a	527366	1	RspFace
+529.384	n/a	529384	9	eggs
+529.925	n/a	529925	2	Rsp NoFace
+531.796	n/a	531796	9	eggs
+532.277	n/a	532277	2	Rsp NoFace
+534.526	n/a	534526	9	eggs
+535.029	n/a	535029	2	Rsp NoFace
+537.267	n/a	537267	7	Schematic Faces Upright
+537.828	n/a	537828	1	RspFace
+539.996	n/a	539996	4	Photographic Faces Upright
+540.612	n/a	540612	1	RspFace
+542.737	n/a	542737	6	Photographic Faces Scrambled
+543.283	n/a	543283	1	RspFace
+545.348	n/a	545348	7	Schematic Faces Upright
+545.81	n/a	545810	1	RspFace
+547.972	n/a	547972	11	Mooney Faces Upright
+548.385	n/a	548385	1	RspFace
+550.83	n/a	550830	10	lines
+551.313	n/a	551313	2	Rsp NoFace
+553.572	n/a	553572	4	Photographic Faces Upright
+553.999	n/a	553999	1	RspFace
+556.301	n/a	556301	12	Mooney Faces Inverted
+556.687	n/a	556687	1	RspFace
+558.925	n/a	558925	12	Mooney Faces Inverted
+559.454	n/a	559454	1	RspFace
+561.442	n/a	561442	9	eggs
+561.918	n/a	561918	2	Rsp NoFace
+564.066	n/a	564066	5	Photographic Faces Inverted
+564.494	n/a	564494	1	RspFace
+566.477	n/a	566477	10	lines
+566.925	n/a	566925	2	Rsp NoFace
+568.984	n/a	568984	11	Mooney Faces Upright
+569.426	n/a	569426	1	RspFace
+571.713	n/a	571713	8	Schematic Faces Inverted
+572.241	n/a	572241	1	RspFace
+574.113	n/a	574113	10	lines
+574.561	n/a	574561	2	Rsp NoFace
+576.843	n/a	576843	8	Schematic Faces Inverted
+577.328	n/a	577328	1	RspFace
+579.69	n/a	579690	5	Photographic Faces Inverted
+580.192	n/a	580192	1	RspFace
+582.09	n/a	582090	11	Mooney Faces Upright
+582.476	n/a	582476	1	RspFace
+584.828	n/a	584828	10	lines
+585.276	n/a	585276	2	Rsp NoFace
+587.463	n/a	587463	11	Mooney Faces Upright
+587.964	n/a	587964	1	RspFace
+590.075	n/a	590075	11	Mooney Faces Upright
+590.523	n/a	590523	1	RspFace
+592.711	n/a	592711	8	Schematic Faces Inverted
+593.21	n/a	593210	1	RspFace
+595.334	n/a	595334	9	eggs
+595.85	n/a	595850	2	Rsp NoFace
+597.97	n/a	597970	6	Photographic Faces Scrambled
+598.554	n/a	598554	1	RspFace
+600.475	n/a	600475	7	Schematic Faces Upright
+600.984	n/a	600984	1	RspFace
+602.875	n/a	602875	8	Schematic Faces Inverted
+603.288	n/a	603288	1	RspFace
+605.498	n/a	605498	3	Mooney Faces Scrambled
+606.166	n/a	606166	2	Rsp NoFace
+608.133	n/a	608133	7	Schematic Faces Upright
+608.55	n/a	608550	1	RspFace
+610.745	n/a	610745	6	Photographic Faces Scrambled
+611.478	n/a	611478	1	RspFace
+613.498	n/a	613498	5	Photographic Faces Inverted
+614.005	n/a	614005	1	RspFace
+616.121	n/a	616121	3	Mooney Faces Scrambled
+616.757	n/a	616757	2	Rsp NoFace
+618.745	n/a	618745	6	Photographic Faces Scrambled
+619.268	n/a	619268	1	RspFace
+621.463	n/a	621463	5	Photographic Faces Inverted
+622.004	n/a	622004	1	RspFace
+624.32	n/a	624320	12	Mooney Faces Inverted
+625.33	n/a	625330	2	Rsp NoFace
+626.932	n/a	626932	9	eggs
+627.665	n/a	627665	2	Rsp NoFace
+629.778	n/a	629778	12	Mooney Faces Inverted
+630.768	n/a	630768	1	RspFace
+632.296	n/a	632296	3	Mooney Faces Scrambled
+632.88	n/a	632880	2	Rsp NoFace
+635.036	n/a	635036	3	Mooney Faces Scrambled
+635.709	n/a	635709	2	Rsp NoFace
+637.554	n/a	637554	8	Schematic Faces Inverted
+638.205	n/a	638205	1	RspFace
+640.177	n/a	640177	8	Schematic Faces Inverted
+640.701	n/a	640701	1	RspFace
+642.906	n/a	642906	10	lines
+643.499	n/a	643499	2	Rsp NoFace
+645.317	n/a	645317	7	Schematic Faces Upright
+645.744	n/a	645744	1	RspFace
+647.917	n/a	647917	9	eggs
+648.478	n/a	648478	2	Rsp NoFace
+650.669	n/a	650669	5	Photographic Faces Inverted
+651.197	n/a	651197	1	RspFace
+653.187	n/a	653187	4	Photographic Faces Upright
+653.644	n/a	653644	1	RspFace
+655.904	n/a	655904	10	lines
+656.368	n/a	656368	2	Rsp NoFace
+658.41	n/a	658410	12	Mooney Faces Inverted
+659.023	n/a	659023	1	RspFace
+660.809	n/a	660809	6	Photographic Faces Scrambled
+661.342	n/a	661342	1	RspFace
+663.433	n/a	663433	5	Photographic Faces Inverted
+663.902	n/a	663902	1	RspFace
+666.185	n/a	666185	4	Photographic Faces Upright
+666.653	n/a	666653	1	RspFace
+668.891	n/a	668891	3	Mooney Faces Scrambled
+669.377	n/a	669377	2	Rsp NoFace
+671.421	n/a	671421	5	Photographic Faces Inverted
+671.904	n/a	671904	1	RspFace
+674.161	n/a	674161	4	Photographic Faces Upright
+674.607	n/a	674607	1	RspFace
+676.877	n/a	676877	3	Mooney Faces Scrambled
+678.06	n/a	678060	2	Rsp NoFace
+679.513	n/a	679513	11	Mooney Faces Upright
+679.964	n/a	679964	1	RspFace
+682.136	n/a	682136	5	Photographic Faces Inverted
+682.603	n/a	682603	1	RspFace
+684.76	n/a	684760	11	Mooney Faces Upright
+685.259	n/a	685259	1	RspFace
+687.501	n/a	687501	10	lines
+688.01	n/a	688010	2	Rsp NoFace
+690.23	n/a	690230	7	Schematic Faces Upright
+690.698	n/a	690698	1	RspFace
+692.972	n/a	692972	9	eggs
+693.528	n/a	693528	2	Rsp NoFace
+695.7	n/a	695700	8	Schematic Faces Inverted
+696.2	n/a	696200	1	RspFace
+698.43	n/a	698430	8	Schematic Faces Inverted
+698.829	n/a	698829	1	RspFace
+701.147	n/a	701147	6	Photographic Faces Scrambled
+701.915	n/a	701915	1	RspFace
+703.676	n/a	703676	5	Photographic Faces Inverted
+704.171	n/a	704171	1	RspFace
+706.194	n/a	706194	10	lines
+706.746	n/a	706746	2	Rsp NoFace
+708.923	n/a	708923	3	Mooney Faces Scrambled
+709.77	n/a	709770	2	Rsp NoFace
+711.641	n/a	711641	12	Mooney Faces Inverted
+712.169	n/a	712169	1	RspFace
+714.382	n/a	714382	4	Photographic Faces Upright
+714.873	n/a	714873	1	RspFace
+717.241	n/a	717241	10	lines
+717.768	n/a	717768	2	Rsp NoFace
+719.959	n/a	719959	4	Photographic Faces Upright
+720.439	n/a	720439	1	RspFace
+722.711	n/a	722711	6	Photographic Faces Scrambled
+723.223	n/a	723223	1	RspFace
+725.323	n/a	725323	7	Schematic Faces Upright
+725.75	n/a	725750	1	RspFace
+727.947	n/a	727947	4	Photographic Faces Upright
+728.501	n/a	728501	1	RspFace
+734.383	n/a	734383	1	RspFace
+734.769	n/a	734769	12	Mooney Faces Inverted
+735.342	n/a	735342	1	RspFace
+737.286	n/a	737286	3	Mooney Faces Scrambled
+737.726	n/a	737726	1	RspFace
+740.025	n/a	740025	4	Photographic Faces Upright
+740.492	n/a	740492	1	RspFace
+742.755	n/a	742755	7	Schematic Faces Upright
+743.163	n/a	743163	1	RspFace
+745.166	n/a	745166	5	Photographic Faces Inverted
+745.531	n/a	745531	1	RspFace
+747.896	n/a	747896	10	lines
+748.442	n/a	748442	2	Rsp NoFace
+750.636	n/a	750636	7	Schematic Faces Upright
+750.937	n/a	750937	1	RspFace
+753.365	n/a	753365	12	Mooney Faces Inverted
+753.767	n/a	753767	1	RspFace
+755.988	n/a	755988	5	Photographic Faces Inverted
+756.374	n/a	756374	1	RspFace
+758.4	n/a	758400	9	eggs
+758.933	n/a	758933	2	Rsp NoFace
+760.917	n/a	760917	11	Mooney Faces Upright
+761.301	n/a	761301	1	RspFace
+763.646	n/a	763646	4	Photographic Faces Upright
+764.067	n/a	764067	1	RspFace
+766.375	n/a	766375	9	eggs
+766.867	n/a	766867	2	Rsp NoFace
+768.881	n/a	768881	12	Mooney Faces Inverted
+769.239	n/a	769239	1	RspFace
+771.622	n/a	771622	7	Schematic Faces Upright
+772.038	n/a	772038	1	RspFace
+774.246	n/a	774246	4	Photographic Faces Upright
+774.678	n/a	774678	1	RspFace
+776.975	n/a	776975	3	Mooney Faces Scrambled
+777.589	n/a	777589	2	Rsp NoFace
+779.598	n/a	779598	12	Mooney Faces Inverted
+780.101	n/a	780101	1	RspFace
+782.222	n/a	782222	6	Photographic Faces Scrambled
+782.74	n/a	782740	1	RspFace
+784.963	n/a	784963	8	Schematic Faces Inverted
+785.476	n/a	785476	1	RspFace
+787.81	n/a	787810	4	Photographic Faces Upright
+788.211	n/a	788211	1	RspFace
+790.434	n/a	790434	8	Schematic Faces Inverted
+790.883	n/a	790883	1	RspFace
+793.163	n/a	793163	10	lines
+793.65	n/a	793650	2	Rsp NoFace
+795.904	n/a	795904	11	Mooney Faces Upright
+796.322	n/a	796322	1	RspFace
+798.634	n/a	798634	11	Mooney Faces Upright
+799.041	n/a	799041	1	RspFace
+801.151	n/a	801151	6	Photographic Faces Scrambled
+801.664	n/a	801664	1	RspFace
+803.775	n/a	803775	7	Schematic Faces Upright
+804.352	n/a	804352	1	RspFace
+806.175	n/a	806175	11	Mooney Faces Upright
+806.771	n/a	806771	1	RspFace
+808.575	n/a	808575	5	Photographic Faces Inverted
+809.011	n/a	809011	1	RspFace
+811.092	n/a	811092	6	Photographic Faces Scrambled
+811.554	n/a	811554	1	RspFace
+813.716	n/a	813716	3	Mooney Faces Scrambled
+814.77	n/a	814770	2	Rsp NoFace
+816.457	n/a	816457	5	Photographic Faces Inverted
+816.897	n/a	816897	1	RspFace
+819.186	n/a	819186	8	Schematic Faces Inverted
+819.713	n/a	819713	1	RspFace
+821.915	n/a	821915	9	eggs
+822.511	n/a	822511	2	Rsp NoFace
+824.55	n/a	824550	11	Mooney Faces Upright
+825.039	n/a	825039	1	RspFace
+827.28	n/a	827280	9	eggs
+827.775	n/a	827775	2	Rsp NoFace
+829.903	n/a	829903	5	Photographic Faces Inverted
+830.35	n/a	830350	1	RspFace
+832.421	n/a	832421	11	Mooney Faces Upright
+832.83	n/a	832830	1	RspFace
+835.15	n/a	835150	12	Mooney Faces Inverted
+835.613	n/a	835613	1	RspFace
+837.562	n/a	837562	6	Photographic Faces Scrambled
+838.205	n/a	838205	1	RspFace
+840.409	n/a	840409	8	Schematic Faces Inverted
+840.859	n/a	840859	1	RspFace
+842.915	n/a	842915	3	Mooney Faces Scrambled
+843.516	n/a	843516	2	Rsp NoFace
+845.55	n/a	845550	5	Photographic Faces Inverted
+845.994	n/a	845994	1	RspFace
+848.386	n/a	848386	5	Photographic Faces Inverted
+848.842	n/a	848842	1	RspFace
+850.797	n/a	850797	3	Mooney Faces Scrambled
+851.497	n/a	851497	2	Rsp NoFace
+853.315	n/a	853315	8	Schematic Faces Inverted
+853.769	n/a	853769	1	RspFace
+856.044	n/a	856044	3	Mooney Faces Scrambled
+856.697	n/a	856697	2	Rsp NoFace
+858.668	n/a	858668	8	Schematic Faces Inverted
+859.16	n/a	859160	1	RspFace
+861.08	n/a	861080	3	Mooney Faces Scrambled
+861.624	n/a	861624	2	Rsp NoFace
+863.809	n/a	863809	9	eggs
+864.359	n/a	864359	2	Rsp NoFace
+866.55	n/a	866550	11	Mooney Faces Upright
+867.031	n/a	867031	1	RspFace
+869.068	n/a	869068	5	Photographic Faces Inverted
+869.541	n/a	869541	1	RspFace
+871.796	n/a	871796	9	eggs
+872.309	n/a	872309	2	Rsp NoFace
+874.314	n/a	874314	12	Mooney Faces Inverted
+875.06	n/a	875060	1	RspFace
+876.832	n/a	876832	10	lines
+877.444	n/a	877444	2	Rsp NoFace
+879.561	n/a	879561	8	Schematic Faces Inverted
+880.004	n/a	880004	1	RspFace
+882.079	n/a	882079	3	Mooney Faces Scrambled
+882.643	n/a	882643	2	Rsp NoFace
+884.596	n/a	884596	12	Mooney Faces Inverted
+885.058	n/a	885058	1	RspFace
+886.996	n/a	886996	10	lines
+887.457	n/a	887457	2	Rsp NoFace
+889.513	n/a	889513	7	Schematic Faces Upright
+889.92	n/a	889920	1	RspFace
+892.135	n/a	892135	10	lines
+892.75	n/a	892750	2	Rsp NoFace
+894.877	n/a	894877	11	Mooney Faces Upright
+895.438	n/a	895438	1	RspFace
+897.276	n/a	897276	9	eggs
+897.997	n/a	897997	2	Rsp NoFace
+899.793	n/a	899793	10	lines
+900.252	n/a	900252	2	Rsp NoFace
+902.417	n/a	902417	10	lines
+902.956	n/a	902956	2	Rsp NoFace
+905.158	n/a	905158	12	Mooney Faces Inverted
+905.691	n/a	905691	1	RspFace
+907.558	n/a	907558	4	Photographic Faces Upright
+908.027	n/a	908027	1	RspFace
+909.97	n/a	909970	8	Schematic Faces Inverted
+910.474	n/a	910474	1	RspFace
+912.699	n/a	912699	6	Photographic Faces Scrambled
+913.338	n/a	913338	1	RspFace
+915.323	n/a	915323	7	Schematic Faces Upright
+915.913	n/a	915913	1	RspFace
+917.84	n/a	917840	4	Photographic Faces Upright
+918.521	n/a	918521	1	RspFace
+920.581	n/a	920581	6	Photographic Faces Scrambled
+921.129	n/a	921129	1	RspFace
+923.087	n/a	923087	10	lines
+923.928	n/a	923928	2	Rsp NoFace
+925.828	n/a	925828	3	Mooney Faces Scrambled
+926.455	n/a	926455	2	Rsp NoFace
+928.558	n/a	928558	4	Photographic Faces Upright
+929.03	n/a	929030	1	RspFace
+931.181	n/a	931181	7	Schematic Faces Upright
+931.67	n/a	931670	1	RspFace
+933.593	n/a	933593	5	Photographic Faces Inverted
+934.021	n/a	934021	1	RspFace
+936.322	n/a	936322	9	eggs
+936.821	n/a	936821	2	Rsp NoFace
+939.064	n/a	939064	4	Photographic Faces Upright
+939.508	n/a	939508	1	RspFace
+941.911	n/a	941911	11	Mooney Faces Upright
+942.388	n/a	942388	1	RspFace
+944.417	n/a	944417	8	Schematic Faces Inverted
+944.82	n/a	944820	1	RspFace
+946.934	n/a	946934	6	Photographic Faces Scrambled
+947.443	n/a	947443	1	RspFace
+949.452	n/a	949452	7	Schematic Faces Upright
+949.875	n/a	949875	1	RspFace
+952.181	n/a	952181	6	Photographic Faces Scrambled
+952.657	n/a	952657	1	RspFace
+954.687	n/a	954687	7	Schematic Faces Upright
+955.158	n/a	955158	1	RspFace
+957.099	n/a	957099	12	Mooney Faces Inverted
+957.589	n/a	957589	1	RspFace
+959.828	n/a	959828	9	eggs
+960.245	n/a	960245	2	Rsp NoFace
+962.346	n/a	962346	10	lines
+962.836	n/a	962836	2	Rsp NoFace
+964.969	n/a	964969	6	Photographic Faces Scrambled
+965.572	n/a	965572	1	RspFace
+967.711	n/a	967711	4	Photographic Faces Upright
+968.291	n/a	968291	1	RspFace
+974.171	n/a	974171	1	RspFace
+974.57	n/a	974570	4	Photographic Faces Upright
+975.035	n/a	975035	1	RspFace
+977.299	n/a	977299	12	Mooney Faces Inverted
+977.834	n/a	977834	1	RspFace
+979.816	n/a	979816	4	Photographic Faces Upright
+980.217	n/a	980217	1	RspFace
+982.228	n/a	982228	9	eggs
+982.728	n/a	982728	2	Rsp NoFace
+985.075	n/a	985075	8	Schematic Faces Inverted
+985.479	n/a	985479	1	RspFace
+987.473	n/a	987473	9	eggs
+987.973	n/a	987973	2	Rsp NoFace
+989.989	n/a	989989	8	Schematic Faces Inverted
+990.388	n/a	990388	1	RspFace
+992.389	n/a	992389	7	Schematic Faces Upright
+992.788	n/a	992788	1	RspFace
+994.907	n/a	994907	4	Photographic Faces Upright
+995.347	n/a	995347	1	RspFace
+997.531	n/a	997531	3	Mooney Faces Scrambled
+998.131	n/a	998131	2	Rsp NoFace
+1000.037	n/a	1000037	11	Mooney Faces Upright
+1000.469	n/a	1000469	1	RspFace
+1002.66	n/a	1002660	6	Photographic Faces Scrambled
+1003.413	n/a	1003413	1	RspFace
+1005.295	n/a	1005295	3	Mooney Faces Scrambled
+1005.956	n/a	1005956	2	Rsp NoFace
+1007.801	n/a	1007801	4	Photographic Faces Upright
+1008.292	n/a	1008292	1	RspFace
+1010.213	n/a	1010213	10	lines
+1010.788	n/a	1010788	2	Rsp NoFace
+1012.836	n/a	1012836	3	Mooney Faces Scrambled
+1013.507	n/a	1013507	1	RspFace
+1015.248	n/a	1015248	7	Schematic Faces Upright
+1016.707	n/a	1016707	1	RspFace
+1017.754	n/a	1017754	7	Schematic Faces Upright
+1018.258	n/a	1018258	1	RspFace
+1020.495	n/a	1020495	6	Photographic Faces Scrambled
+1021.33	n/a	1021330	1	RspFace
+1022.895	n/a	1022895	11	Mooney Faces Upright
+1023.409	n/a	1023409	1	RspFace
+1025.413	n/a	1025413	4	Photographic Faces Upright
+1025.857	n/a	1025857	1	RspFace
+1027.825	n/a	1027825	5	Photographic Faces Inverted
+1028.257	n/a	1028257	1	RspFace
+1030.342	n/a	1030342	9	eggs
+1030.861	n/a	1030861	2	Rsp NoFace
+1032.963	n/a	1032963	4	Photographic Faces Upright
+1033.421	n/a	1033421	1	RspFace
+1035.48	n/a	1035480	10	lines
+1036.044	n/a	1036044	2	Rsp NoFace
+1037.986	n/a	1037986	7	Schematic Faces Upright
+1038.86	n/a	1038860	1	RspFace
+1040.504	n/a	1040504	6	Photographic Faces Scrambled
+1041.259	n/a	1041259	1	RspFace
+1043.022	n/a	1043022	3	Mooney Faces Scrambled
+1043.755	n/a	1043755	2	Rsp NoFace
+1045.645	n/a	1045645	12	Mooney Faces Inverted
+1046.745	n/a	1046745	2	Rsp NoFace
+1048.163	n/a	1048163	5	Photographic Faces Inverted
+1048.601	n/a	1048601	1	RspFace
+1050.457	n/a	1050457	10	lines
+1051.049	n/a	1051049	2	Rsp NoFace
+1053.08	n/a	1053080	8	Schematic Faces Inverted
+1053.64	n/a	1053640	1	RspFace
+1055.716	n/a	1055716	9	eggs
+1056.264	n/a	1056264	2	Rsp NoFace
+1058.444	n/a	1058444	8	Schematic Faces Inverted
+1058.934	n/a	1058934	1	RspFace
+1060.856	n/a	1060856	5	Photographic Faces Inverted
+1061.286	n/a	1061286	1	RspFace
+1063.479	n/a	1063479	10	lines
+1063.925	n/a	1063925	2	Rsp NoFace
+1066.103	n/a	1066103	7	Schematic Faces Upright
+1066.501	n/a	1066501	1	RspFace
+1068.832	n/a	1068832	11	Mooney Faces Upright
+1069.317	n/a	1069317	1	RspFace
+1071.349	n/a	1071349	10	lines
+1071.843	n/a	1071843	2	Rsp NoFace
+1074.09	n/a	1074090	11	Mooney Faces Upright
+1074.579	n/a	1074579	1	RspFace
+1076.49	n/a	1076490	5	Photographic Faces Inverted
+1076.914	n/a	1076914	1	RspFace
+1079.231	n/a	1079231	10	lines
+1079.714	n/a	1079714	2	Rsp NoFace
+1081.855	n/a	1081855	11	Mooney Faces Upright
+1082.32	n/a	1082320	1	RspFace
+1084.478	n/a	1084478	9	eggs
+1084.977	n/a	1084977	2	Rsp NoFace
+1086.878	n/a	1086878	12	Mooney Faces Inverted
+1087.615	n/a	1087615	1	RspFace
+1089.502	n/a	1089502	5	Photographic Faces Inverted
+1089.935	n/a	1089935	1	RspFace
+1092.137	n/a	1092137	7	Schematic Faces Upright
+1092.639	n/a	1092639	1	RspFace
+1094.761	n/a	1094761	9	eggs
+1095.262	n/a	1095262	2	Rsp NoFace
+1097.384	n/a	1097384	9	eggs
+1097.822	n/a	1097822	2	Rsp NoFace
+1099.902	n/a	1099902	4	Photographic Faces Upright
+1100.365	n/a	1100365	1	RspFace
+1102.302	n/a	1102302	12	Mooney Faces Inverted
+1105.612	n/a	1105612	1	RspFace
+1106.02	n/a	1106020	8	Schematic Faces Inverted
+1106.524	n/a	1106524	1	RspFace
+1108.643	n/a	1108643	6	Photographic Faces Scrambled
+1109.404	n/a	1109404	1	RspFace
+1111.161	n/a	1111161	5	Photographic Faces Inverted
+1111.691	n/a	1111691	1	RspFace
+1113.902	n/a	1113902	8	Schematic Faces Inverted
+1114.363	n/a	1114363	1	RspFace
+1116.631	n/a	1116631	12	Mooney Faces Inverted
+1117.291	n/a	1117291	1	RspFace
+1119.042	n/a	1119042	10	lines
+1119.496	n/a	1119496	2	Rsp NoFace
+1121.664	n/a	1121664	3	Mooney Faces Scrambled
+1122.567	n/a	1122567	2	Rsp NoFace
+1124.394	n/a	1124394	5	Photographic Faces Inverted
+1124.807	n/a	1124807	1	RspFace
+1126.806	n/a	1126806	7	Schematic Faces Upright
+1127.255	n/a	1127255	1	RspFace
+1129.535	n/a	1129535	5	Photographic Faces Inverted
+1130.006	n/a	1130006	1	RspFace
+1131.947	n/a	1131947	6	Photographic Faces Scrambled
+1132.789	n/a	1132789	1	RspFace
+1134.464	n/a	1134464	5	Photographic Faces Inverted
+1134.995	n/a	1134995	1	RspFace
+1137.193	n/a	1137193	8	Schematic Faces Inverted
+1137.747	n/a	1137747	1	RspFace
+1139.813	n/a	1139813	9	eggs
+1140.319	n/a	1140319	2	Rsp NoFace
+1142.437	n/a	1142437	4	Photographic Faces Upright
+1142.831	n/a	1142831	1	RspFace
+1145.283	n/a	1145283	3	Mooney Faces Scrambled
+1146.013	n/a	1146013	2	Rsp NoFace
+1148.024	n/a	1148024	12	Mooney Faces Inverted
+1148.493	n/a	1148493	1	RspFace
+1150.754	n/a	1150754	12	Mooney Faces Inverted
+1151.356	n/a	1151356	1	RspFace
+1153.377	n/a	1153377	10	lines
+1153.9	n/a	1153900	2	Rsp NoFace
+1155.789	n/a	1155789	7	Schematic Faces Upright
+1156.3	n/a	1156300	1	RspFace
+1158.518	n/a	1158518	9	eggs
+1159.018	n/a	1159018	2	Rsp NoFace
+1160.929	n/a	1160929	6	Photographic Faces Scrambled
+1161.61	n/a	1161610	1	RspFace
+1163.659	n/a	1163659	11	Mooney Faces Upright
+1164.185	n/a	1164185	1	RspFace
+1166.282	n/a	1166282	12	Mooney Faces Inverted
+1167.688	n/a	1167688	2	Rsp NoFace
+1168.694	n/a	1168694	6	Photographic Faces Scrambled
+1169.848	n/a	1169848	1	RspFace
+1171.423	n/a	1171423	8	Schematic Faces Inverted
+1172.119	n/a	1172119	1	RspFace
+1173.929	n/a	1173929	11	Mooney Faces Upright
+1174.57	n/a	1174570	1	RspFace
+1176.341	n/a	1176341	3	Mooney Faces Scrambled
+1177.002	n/a	1177002	2	Rsp NoFace
+1178.964	n/a	1178964	8	Schematic Faces Inverted
+1179.45	n/a	1179450	1	RspFace
+1181.694	n/a	1181694	10	lines
+1182.23	n/a	1182230	2	Rsp NoFace
+1184.314	n/a	1184314	11	Mooney Faces Upright
+1184.806	n/a	1184806	1	RspFace
+1186.832	n/a	1186832	3	Mooney Faces Scrambled
+1187.893	n/a	1187893	2	Rsp NoFace
+1189.243	n/a	1189243	11	Mooney Faces Upright
+1189.717	n/a	1189717	1	RspFace
+1191.867	n/a	1191867	6	Photographic Faces Scrambled
+1192.548	n/a	1192548	1	RspFace
+1194.491	n/a	1194491	3	Mooney Faces Scrambled
+1195.22	n/a	1195220	2	Rsp NoFace
+1196.891	n/a	1196891	7	Schematic Faces Upright
+1199.408	n/a	1199408	6	Photographic Faces Scrambled
+1200.243	n/a	1200243	1	RspFace
+1202.149	n/a	1202149	12	Mooney Faces Inverted
+1202.867	n/a	1202867	1	RspFace
+1204.667	n/a	1204667	4	Photographic Faces Upright
+1205.154	n/a	1205154	1	RspFace
