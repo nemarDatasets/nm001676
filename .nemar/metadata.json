@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG latinus Model: An EEG Dataset of Face Perception in Autism Spectrum Disorder",
+  "description": "This dataset contains 44 EEG recordings of face perception from participants with autism spectrum disorder (ASD) and control participants. Participants judged whether photographic, schematic and Mooney stimuli looked like faces. The recordings were converted to BrainVision format with 40 channels (36 scalp EEG and 4 EOG) sampled at 1000 Hz, and the source event tables were retained.",
+  "methods_description": "EEG was recorded with 36 scalp channels and four ocular leads (HEOL, HEOR, VEOU, VEOL) at 1000 Hz during a face perception task with photographic, schematic and Mooney stimuli. EEGLAB SET/FDT recordings were converted to BrainVision with pybv/MNE-Python. No filtering, resampling, rereferencing or artifact correction was applied during conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Castelhano, João": {
       "orcid": "0000-0002-8996-1515",
@@ -47,6 +52,25 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "face perception"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    },
+    {
+      "term": "Mooney faces"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.21643179",
@@ -74,14 +98,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG latinus Model: An EEG Dataset of Face Perception in Autism Spectrum Disorder",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "8.04 GB (45 files)"
   ],
@@ -92,26 +113,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw EEG recordings from 44 participants performing a face-perception task in which photographic, schematic and Mooney stimuli were judged as face or non-face. The release includes 10 participants with autism spectrum disorder and 34 controls, recorded with 36 scalp EEG channels and four ocular channels at 1000 Hz. It is a BIDS conversion of the complete deposited Zenodo release, with event tables retained and group and clinical information omitted.",
-  "methods_description": "EEG was recorded at 1000 Hz from 36 scalp channels plus four ocular channels (HEOL, HEOR, VEOU, VEOL) while participants judged whether photographic, schematic and Mooney stimuli looked like faces. Source EEGLAB SET/FDT files were converted to BrainVision format with float32 values and n/a units. No filtering, resampling, rereferencing or artifact correction was applied during conversion.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "autism spectrum disorder"
-    },
-    {
-      "term": "face perception"
-    },
-    {
-      "term": "Mooney faces"
-    },
-    {
-      "term": "perceptual decision making"
-    }
-  ],
-  "source_hash": "6809d7443bb645eaac44764cb9ac62a23eea32cab4978dba710f628b8583b5b8"
+  "source_hash": "b837de16091fde1fb7fe916451d2beffadbe486bc5639c9ae380f3db539dab9b"
 }
